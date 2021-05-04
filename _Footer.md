@@ -39,8 +39,8 @@ before inviting the bot to any server it requires ADMINISTRATOR permissions
 ![Screenshot 2021-05-04 at 11 23 52 AM](https://user-images.githubusercontent.com/75148429/117051279-386df180-accb-11eb-832b-af1b59eb08f2.png)
 + step 15 next go to the oAuth2 page and click bot and Administrator then copy the link from the center.
 ![te](https://user-images.githubusercontent.com/75148429/117051828-d5c92580-accb-11eb-9c80-6032bd15303c.png)
-+step 16 now you can invite it to servers. 
-+im not going to tell you how to get it into other peoples server. im not gunna spoonfeed. 
++ step 16 now you can invite it to servers. 
++ im not going to tell you how to get it into other peoples server. im not gunna spoonfeed. 
 + Tutorial made by stiizzy cat. I am not responsible for your actions :) - good day
 
 
