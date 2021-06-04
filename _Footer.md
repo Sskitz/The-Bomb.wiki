@@ -41,7 +41,7 @@ before inviting the bot to any server it requires ADMINISTRATOR permissions
 ![te](https://user-images.githubusercontent.com/75148429/117051828-d5c92580-accb-11eb-9c80-6032bd15303c.png)
 + step 16 now you can invite it to servers. 
 + im not going to tell you how to get it into other peoples server. im not gunna spoonfeed. 
-+ Tutorial made by stiizzy cat. I am not responsible for your actions :) - good day
++ Tutorial made by stiizzy. I am not responsible for your actions :) - good day
 
 
 
